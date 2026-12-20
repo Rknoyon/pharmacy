@@ -1,0 +1,48 @@
+* {
+    background-color: rgb(255, 255, 255);
+   
+}
+.img1{
+    width: 50px;
+    height: auto;
+      position: absolute;
+  right:  80%;
+   top: 15px;
+    
+}
+
+.nav {
+   
+    list-style: none;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.div2 {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    width: 700px;
+    padding: 5px 10px;
+    border: 2px solid black;
+    border-radius: 30px;
+}
+
+button {
+    background-color: rgb(0, 0, 240);
+    border-radius: 20px;
+    color: white;
+     padding: 12px 25px;
+    font-size: 13px;
+
+   
+}
+.b1{
+       position: absolute;
+   left: 80%;
+   top: 15px;
+}
