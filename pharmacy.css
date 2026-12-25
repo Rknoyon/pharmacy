@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
 * {
     background-color: rgb(255, 255, 255);
 
@@ -6,6 +8,8 @@
 body {
 
     padding-top: 15px;
+     padding-bottom: 100px;
+
 }
 
 .img1 {
@@ -43,7 +47,7 @@ body {
 }
 
 button {
-    background-color: rgb(0, 0, 240);
+    background-color: #146AD2;
     border-radius: 20px;
     color: white;
     padding: 12px 25px;
@@ -61,7 +65,7 @@ button {
 
 .sec1d {
     height: 70vh;
-    background-color: blue;
+    background-color: #16215D;
     position: relative;
     top: 20px;
     margin: 12px;
@@ -92,11 +96,19 @@ button {
 .sp2 {
     background-color: transparent;
     color: white;
-    font-size: large;
+
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
 }
 
 .bu3 {
-    background-color: rgb(176, 132, 170);
+    background-color: #EBBFD3;
+    color: black;
+    font: weight 600;
+    font-size: medium;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+
 }
 
 .img3 {
@@ -114,20 +126,23 @@ button {
     top: 90px;
     margin: auto;
     border-radius: 90px;
-    width: 97vw;
+    width: 90vw;
     display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+
 
 }
 
 .card1 {
     position: relative;
     top: 7px;
-
     margin: 50px;
     padding: 10px;
     background-color: #DDBC3A;
-    max-width: 20vw;
+    width: 15vw;
     height: 40vh;
+
 
     border-radius: 30px;
 }
@@ -139,34 +154,113 @@ button {
     margin: 50px;
     padding: 10px;
     background-color: #A4CCCB;
-    max-width: 20vw;
+    width: 15vw;
     height: 40vh;
-
-    border-radius: 30px;
+    border-radius: 45px;
 }
 
 .card3 {
     position: relative;
     top: 7px;
-
     margin: 50px;
     padding: 10px;
     background-color: #E8C2D4;
-    max-width: 20vw;
+    width: 15vw;
     height: 40vh;
-
     border-radius: 30px;
 }
 
 .card4 {
     position: relative;
     top: 7px;
-
     margin: 50px;
     padding: 10px;
     background-color: #98B5EA;
-    max-width: 20vw;
+    width: 15vw;
     height: 40vh;
-
     border-radius: 30px;
+}
+
+.cr1s {
+    width: 8vw;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+    background-color: transparent;
+    margin: 24px;
+    padding: 0;
+
+}
+
+.cr2s {
+    margin: 24px;
+    padding: 0;
+    background-color: transparent;
+
+}
+
+.me1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.ee {
+    background-color: transparent;
+}
+.s3nd{
+   
+    background-color: rgb(186, 192, 196);
+    position: relative;
+    top: 90px;
+   
+    border-radius: 90px;
+   width: 90vw;
+   height: 500px;
+    display: flex;
+    justify-content: space-between;
+    box-sizing: border-box;
+    margin: 50px 70px;
+    padding: 20px;
+
+
+}
+.meet1{
+ width: 400px;
+ height: auto; 
+ background-color: transparent;
+ border-radius: 5px;
+ 
+
+}
+.box1{
+    width: 25vw;
+    background-color:transparent;
+    display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.box2{
+width: 50vw;
+height: auto;
+background-color: transparent;
+ display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 55px;
+}
+.d1{
+    background-color: transparent;
+   
+}
+.d2{
+    background-color: transparent;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 38px;
+}
+.d3{
+    background-color: transparent;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+
 }
